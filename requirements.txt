@@ -1,0 +1,6 @@
+flask
+PyPDF2
+sentence-transformers
+scikit-learn
+gunicorn
+torch --index-url https://download.pytorch.org/whl/cpu
